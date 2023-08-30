@@ -1,0 +1,1 @@
+Ressource ponctuelle pour la formation : voir [le Ghist](https://gist.github.com/darko-itpro/30fe69d027fcd111759acbfda583ce88)
